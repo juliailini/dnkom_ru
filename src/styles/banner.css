@@ -1,0 +1,125 @@
+/* Промобаннер */
+.promo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  container-type: inline-size;
+}
+
+.promo__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  padding: 40px 48px 28px;
+  /* лёгкий новогодний акцент: красная «лента» за цифрой */
+  background:
+    radial-gradient(circle at 78% 50%, var(--red-tint) 0 34%, transparent 34.2%),
+    var(--white);
+}
+
+.promo__title {
+  font-size: clamp(1.75rem, 1rem + 2.4vw, 2.75rem);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  max-width: 16ch;
+}
+
+.promo__sub {
+  margin-top: 14px;
+  max-width: 44ch;
+  color: var(--ink-2);
+  font-size: var(--fs-18);
+}
+
+.promo__cta {
+  margin-top: 24px;
+}
+
+.promo__visual .yearmark {
+  font-size: clamp(5rem, 11vw, 9.5rem);
+}
+
+.promo__warning {
+  padding: 12px 48px;
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 700;
+  /* ≥ 5% площади баннера: 360 px × 5% ≈ 18 px высоты полосы минимум */
+  font-size: clamp(0.95rem, 0.8rem + 0.5vw, 1.15rem);
+  line-height: 1.35;
+}
+
+.promo--mobile .promo__body {
+  grid-template-columns: 1fr;
+  padding: 24px 20px 20px;
+  gap: 8px;
+  background: var(--white);
+}
+
+.promo--mobile .promo__visual {
+  order: -1;
+  margin: -24px -20px 12px;
+  padding: 22px 12px 18px;
+  background: var(--red-tint);
+}
+
+.promo--mobile .promo__visual .yearmark {
+  font-size: 5.5rem;
+}
+
+.promo--mobile .promo__title {
+  font-size: 1.625rem;
+}
+
+.promo--mobile .promo__sub {
+  font-size: var(--fs-16);
+}
+
+.promo--mobile .promo__cta {
+  width: 100%;
+}
+
+.promo--mobile .promo__warning {
+  padding: 12px 20px;
+  font-size: 0.95rem;
+}
+
+@container (max-width: 700px) {
+  .promo--desktop .promo__body {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+  .promo--desktop .promo__visual {
+    order: -1;
+  }
+}
+
+/* Демо-страница */
+.banner-demo {
+  padding: 40px 0 80px;
+  background: var(--surface);
+  min-height: 100vh;
+}
+
+.banner-demo__title {
+  font-size: var(--fs-28);
+}
+
+.banner-demo__lead {
+  margin-top: 8px;
+  max-width: 70ch;
+  color: var(--ink-2);
+}
+
+.banner-demo__label {
+  margin: 32px 0 12px;
+  font-size: var(--fs-16);
+  color: var(--ink-3);
+}
+
+.banner-demo__frame--mobile {
+  max-width: 360px;
+}

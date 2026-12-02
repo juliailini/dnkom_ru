@@ -1,0 +1,53 @@
+/*
+ * Дизайн-токены спецпроекта. Красный — приближение фирменного цвета ДНКОМ:
+ * при размещении заменить значениями из брендбука (см. docs/design-system.md).
+ */
+:root {
+  color-scheme: light;
+
+  --red: #da1f2b; /* заливки, крупные акценты */
+  --red-ink: #be1622; /* текст и мелкие элементы: контраст 6:1 на белом */
+  --red-deep: #9c111b; /* hover/active */
+  --red-tint: #fdeeef;
+  --red-tint-2: #f7d5d8;
+
+  --ink: #1e2229;
+  --ink-2: #4a505c;
+  --ink-3: #6b717d;
+  --grey-26: #7d8491; /* контур 2026 (не текст): 3,7:1 */
+  --grey-26-ink: #5c6370; /* текстовые значения 2026: 6:1 */
+  --line: #e3e6eb;
+  --line-2: #eef0f3;
+  --surface: #f4f6f8;
+  --white: #ffffff;
+  --ok: #1d7a4b;
+  --ok-tint: #e8f5ee;
+
+  --font: 'Onest', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --display: 'Unbounded', 'Onest', system-ui, sans-serif;
+
+  --fs-12: 0.75rem;
+  --fs-14: 0.875rem;
+  --fs-16: 1rem;
+  --fs-18: 1.125rem;
+  --fs-22: 1.375rem;
+  --fs-28: 1.75rem;
+  --fs-36: 2.25rem;
+
+  --radius-s: 8px;
+  --radius: 14px;
+  --radius-l: 22px;
+
+  --shadow-1: 0 1px 2px rgba(30, 34, 41, 0.06), 0 6px 20px -12px rgba(30, 34, 41, 0.22);
+  --shadow-bar: 0 -10px 30px -18px rgba(30, 34, 41, 0.35);
+
+  --gutter: 16px;
+  --container: 1240px;
+  --header-h: 60px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 32px;
+  }
+}

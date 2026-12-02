@@ -1,0 +1,6 @@
+# Фрагмент для общего robots.txt dnkom.ru (добавляется SEO-командой после согласования).
+# Посадочная страница индексируется; персональные результаты не имеют собственных URL.
+User-agent: *
+Allow: /newyear2027/
+Disallow: /newyear2027/*?*ab_
+Disallow: /newyear2027/banner.html
